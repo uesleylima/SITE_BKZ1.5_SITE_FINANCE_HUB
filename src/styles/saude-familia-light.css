@@ -1,0 +1,51 @@
+
+/* Light Theme Specific Overrides and Utilities for Saúde & Família */
+
+/* Ensure inputs are readable in light mode */
+[data-theme="light"] .sf-input::placeholder {
+  color: #94a3b8; /* slate-400 */
+}
+
+/* Ensure wizard step lines are visible */
+[data-theme="light"] .sf-wizard-line-bg {
+  background-color: #e2e8f0; /* slate-200 */
+}
+
+/* Card hover effects specific tweaks for light mode */
+[data-theme="light"] .sf-card:hover {
+  background-color: #ffffff;
+  border-color: #3b82f6; /* blue-500 */
+  box-shadow: 0 10px 25px -5px rgba(59, 130, 246, 0.15), 0 8px 10px -6px rgba(59, 130, 246, 0.1);
+}
+
+/* Button variants */
+.sf-btn-primary {
+  background-color: var(--sf-accent);
+  color: white;
+}
+.sf-btn-primary:hover {
+  background-color: var(--sf-accent-hover);
+}
+
+.sf-btn-outline {
+  background-color: transparent;
+  border: 1px solid var(--sf-border);
+  color: var(--sf-text-primary);
+}
+.sf-btn-outline:hover {
+  background-color: var(--sf-bg-input);
+  color: var(--sf-text-primary);
+}
+
+/* Select trigger specific fix */
+.sf-select-trigger {
+  background-color: var(--sf-bg-input);
+  border-color: var(--sf-border);
+  color: var(--sf-text-primary);
+}
+
+/* Modal Content */
+.sf-modal-content {
+  background-color: var(--sf-bg-page);
+  border-color: var(--sf-border);
+}

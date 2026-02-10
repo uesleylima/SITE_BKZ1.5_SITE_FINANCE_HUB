@@ -1,0 +1,19 @@
+## Pages
+- [- BKZ Capital](/tradeview): No description available
+- [| Jornada R1](/jornadar1): No description available
+- [Acelerador - BKZ Capital Hub](/acelerador): No description available
+- [Área Cliente Safra | BKZ Capital](/clientebkzsafra): No description available
+- [Bússola do Investidor - BKZ Capital Hub](/bussoladoinvestidor): No description available
+- [Começa por aqui | Sistema Financeiro](/primeirospassos): Inicie sua jornada financeira com os primeiros passos essenciais.
+- [Criar Usuário (Admin) - BKZ Capital Hub](/adminusercreation): Área administrativa para criação de novos usuários
+- [Dashboard | Finance Hub](/dashboard): No description available
+- [Login - Finance Hub](/login): Acesse o Finance Hub - Sua plataforma de inteligência financeira.
+- [Metas e Objetivos | BKZ Capital](/metasobjetivos): No description available
+- [Para Carteiras | Finance Hub](/paracarteiras): No description available
+- [Para sua Família - BKZ Capital Hub](/parasuafamilia): Proteção familiar, sucessão e planejamento patrimonial
+- [Planejamento Financeiro | Orçamento Inteligente](/planejamento): Organize suas finanças com nosso grid inteligente de orçamento.
+- [Plano de Execução - BKZ Capital](/cockpitplanoexecucao): No description available
+- [Resumo Geral - BKZ Capital](/resumofinanceiro): No description available
+- [Seus Investimentos | BKZ Capital](/seuinvestimentos): Mapeie seu patrimônio e investimentos na jornada BKZ Capital.
+- [Swing Trade & Carteiras - BKZ](/swingtrade): No description available
+- [Validador de Investimento - BKZ Capital Hub](/validadorinvestimento): No description available

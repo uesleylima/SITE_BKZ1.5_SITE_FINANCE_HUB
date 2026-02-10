@@ -1,0 +1,75 @@
+:root {
+  /* Light Theme Tokens */
+  --bg: #F6F8FB;
+  --bg-2: #ECF0F7;
+  --surface: #FFFFFF;
+  --surface-hover: #F8FAFC;
+  --text: #0B1929;
+  --text-2: #475569;
+  --text-muted: #94A3B8;
+  --primary: #00A2DD;
+  --primary-hover: #008BBF;
+  --primary-light: rgba(0, 162, 221, 0.1);
+  --secondary: #64748B;
+  --border: #E2E8F0;
+  --border-2: #D9E3E8;
+  
+  --success: #10B981;
+  --success-light: #D1FAE5;
+  --warning: #F59E0B;
+  --warning-light: #FEF3C7;
+  --error: #EF4444;
+  --error-light: #FEE2E2;
+  
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+[data-theme="dark"] {
+  /* Dark Theme Tokens */
+  --bg: #0B1929;
+  --bg-2: #07111D;
+  --surface: rgba(26, 42, 58, 0.88);
+  --surface-hover: rgba(36, 52, 68, 0.95);
+  --text: #FFFFFF;
+  --text-2: #CBD5E1;
+  --text-muted: #64748B;
+  --primary: #00A2DD;
+  --primary-hover: #38BDF8;
+  --primary-light: rgba(0, 162, 221, 0.2);
+  --secondary: #94A3B8;
+  --border: #1E293B;
+  --border-2: #1E293B;
+  
+  --success: #34D399;
+  --success-light: rgba(16, 185, 129, 0.2);
+  --warning: #FBBF24;
+  --warning-light: rgba(245, 158, 11, 0.2);
+  --error: #F87171;
+  --error-light: rgba(239, 68, 68, 0.2);
+
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Global Transitions */
+*, *::before, *::after {
+  transition-property: background-color, border-color, color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 300ms;
+}
+
+/* Utility Classes based on Variables */
+.bg-theme-surface { background-color: var(--surface); }
+.bg-theme-bg { background-color: var(--bg); }
+.text-theme-primary { color: var(--text); }
+.text-theme-secondary { color: var(--text-2); }
+.border-theme { border-color: var(--border); }
