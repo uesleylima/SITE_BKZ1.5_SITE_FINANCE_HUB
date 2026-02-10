@@ -1,0 +1,130 @@
+
+:root {
+  /* Light Theme (Default) */
+  --sf-bg-page: #f8fafc; /* slate-50 */
+  --sf-bg-card: #ffffff;
+  --sf-bg-card-hover: #ffffff;
+  --sf-bg-input: #ffffff;
+  
+  --sf-border: #e2e8f0; /* slate-200 */
+  --sf-border-hover: #3b82f6; /* blue-500 */
+  --sf-border-focus: #3b82f6;
+  
+  --sf-text-primary: #0f172a; /* slate-900 */
+  --sf-text-secondary: #64748b; /* slate-500 */
+  --sf-text-muted: #94a3b8; /* slate-400 */
+  
+  --sf-accent: #2563eb; /* blue-600 */
+  --sf-accent-hover: #1d4ed8; /* blue-700 */
+  --sf-accent-light: rgba(37, 99, 235, 0.1);
+  
+  --sf-icon-bg: #eff6ff; /* blue-50 */
+  --sf-icon-color: #3b82f6; /* blue-500 */
+  
+  --sf-shadow-card: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --sf-shadow-hover: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  
+  --sf-hero-gradient-from: #1e293b; /* Keep Hero dark even in light mode for contrast or adjust */
+  --sf-hero-gradient-to: #0f172a;
+}
+
+[data-theme="dark"] {
+  /* Dark Theme */
+  --sf-bg-page: #020617; /* slate-950 */
+  --sf-bg-card: rgba(30, 41, 59, 0.5); /* slate-800/50 */
+  --sf-bg-card-hover: rgba(30, 41, 59, 0.8); /* slate-800 */
+  --sf-bg-input: #1e293b; /* slate-800 */
+  
+  --sf-border: #334155; /* slate-700 */
+  --sf-border-hover: rgba(59, 130, 246, 0.5); /* blue-500/50 */
+  --sf-border-focus: #3b82f6;
+  
+  --sf-text-primary: #ffffff;
+  --sf-text-secondary: #94a3b8; /* slate-400 */
+  --sf-text-muted: #64748b; /* slate-500 */
+  
+  --sf-accent: #2563eb; /* blue-600 */
+  --sf-accent-hover: #3b82f6; /* blue-500 */
+  --sf-accent-light: rgba(59, 130, 246, 0.2); /* blue-500/20 */
+  
+  --sf-icon-bg: rgba(59, 130, 246, 0.2); /* blue-500/20 */
+  --sf-icon-color: #60a5fa; /* blue-400 */
+  
+  --sf-shadow-card: none;
+  --sf-shadow-hover: 0 12px 32px rgba(63, 140, 255, 0.15);
+  
+  --sf-hero-gradient-from: #0f172a; /* slate-900 */
+  --sf-hero-gradient-to: #1e293b; /* slate-800 */
+}
+
+/* Global Transitions for Theme Change */
+body, 
+.sf-bg-page,
+.sf-card, 
+.sf-input,
+.sf-text-primary,
+.sf-text-secondary {
+  transition: background-color 250ms ease, 
+              color 250ms ease, 
+              border-color 250ms ease, 
+              box-shadow 250ms ease;
+}
+
+/* Semantic Classes */
+.sf-bg-page {
+  background-color: var(--sf-bg-page);
+}
+
+.sf-text-primary {
+  color: var(--sf-text-primary);
+}
+
+.sf-text-secondary {
+  color: var(--sf-text-secondary);
+}
+
+.sf-card {
+  background-color: var(--sf-bg-card);
+  border: 1px solid var(--sf-border);
+  box-shadow: var(--sf-shadow-card);
+}
+
+.sf-card:hover {
+  background-color: var(--sf-bg-card-hover);
+  border-color: var(--sf-border-hover);
+  box-shadow: var(--sf-shadow-hover);
+  transform: translateY(-2px);
+}
+
+.sf-input {
+  background-color: var(--sf-bg-input);
+  border: 1px solid var(--sf-border);
+  color: var(--sf-text-primary);
+}
+
+.sf-input:focus {
+  border-color: var(--sf-border-focus);
+  outline: none;
+  ring: 2px solid var(--sf-accent-light);
+}
+
+.sf-icon-wrapper {
+  background-color: var(--sf-icon-bg);
+  color: var(--sf-icon-color);
+}
+
+/* Specific component overrides */
+.sf-step-active {
+  background-color: var(--sf-accent);
+  color: white;
+}
+
+.sf-step-inactive {
+  background-color: var(--sf-bg-input);
+  border: 1px solid var(--sf-border);
+  color: var(--sf-text-secondary);
+}
+
+.sf-hero {
+  background: linear-gradient(to right, var(--sf-hero-gradient-from), var(--sf-hero-gradient-to));
+}

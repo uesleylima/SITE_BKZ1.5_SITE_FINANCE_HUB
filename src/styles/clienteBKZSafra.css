@@ -1,0 +1,13 @@
+.cliente-bkz-container { 
+  display: flex;
+  flex-direction: column; 
+  gap: 24px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
